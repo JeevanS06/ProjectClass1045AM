@@ -17,4 +17,19 @@ public class ClassA {
 
 	}
 
+	private void bug() {
+		System.out.println("Bug");
+
+	}
+
+	private void error() {
+		System.out.println("Error");
+
+	}
+
+	private void defect() {
+		System.out.println("Defect");
+
+	}
+
 }

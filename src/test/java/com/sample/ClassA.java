@@ -17,6 +17,22 @@ public class ClassA {
 
 	}
 
+	private void webTesting() {
+		System.out.println("Selenium");
+
+	}
+
+	private void apiTesting() {
+		System.out.println("Postman");
+
+	}
+
+	private void mobileTesting() {
+		System.out.println("Appium");
+
+
+	}
+	
 	private void bug() {
 		System.out.println("Bug");
 
@@ -29,7 +45,7 @@ public class ClassA {
 
 	private void defect() {
 		System.out.println("Defect");
-
+		
 	}
 
 }
